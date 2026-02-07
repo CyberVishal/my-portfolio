@@ -1,0 +1,11 @@
+Model Information:
+* title:	Scifi Door
+* source:	https://sketchfab.com/3d-models/scifi-door-2227dd54a9764dbea6efabbcef242eb7
+* author:	local_waver (https://sketchfab.com/cltyndall)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Scifi Door" (https://sketchfab.com/3d-models/scifi-door-2227dd54a9764dbea6efabbcef242eb7) by local_waver (https://sketchfab.com/cltyndall) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
